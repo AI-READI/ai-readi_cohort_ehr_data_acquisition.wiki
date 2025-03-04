@@ -8,3 +8,5 @@ ai-readi> ehr > uw > incoming folder
 
 ![image](https://github.com/user-attachments/assets/266a0665-3dcc-42d4-9739-1fddabdc0d4f)
 
+Note that these files are pipe delimeted .csv files. The commas delimeted files are problematic as the string values can contain commas. We can provide the exporters to take care of the delimiters, formatting, headers, and everything else to be more compliant with our formatting. 
+
