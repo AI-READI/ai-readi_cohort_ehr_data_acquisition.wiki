@@ -1,4 +1,4 @@
-## ai-readi> ehr > uw > incoming > - folder naming convention
+## ai-readi> ehr > uw > incoming > - sftp folder naming convention
 * uw_ehr_omop_yyyymmdd  - zip file naming convention 
 * parent directory 
 
