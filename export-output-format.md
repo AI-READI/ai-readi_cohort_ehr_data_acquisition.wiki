@@ -1,4 +1,4 @@
-ai-readi> uw > ehr > incoming folder 
+ai-readi> ehr > uw > incoming folder 
 * uw_ehr_omop_yyyymmdd  - zip file naming convention 
 * parent directory 
 
