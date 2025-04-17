@@ -4,3 +4,5 @@
 * Local EHR data for the ai-readi participants are extracted and submitted
 ![image](https://github.com/user-attachments/assets/6a972a54-49b8-40f7-8001-6469c3a499f5)
 
+* [Please read Instructions for AI-READI site EHR data upload](https://docs.google.com/document/d/1hflYI3GxM5d1Ms-U-i8_qDhoyKfhgSUwpC6xvv5lSMk/edit?tab=t.0)
+
