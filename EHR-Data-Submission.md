@@ -34,11 +34,11 @@ Maintain an internal log or data dictionary explaining howow the person_id was t
 2. Apply shift to all dates fields in OMOP domain table: shift all dates per person by a consistent, randomly assigned offset number gerated above. This ensures that no real date is exposed. Shifting all dates per person by a consistent offset preserves the intervals and the sequences between events in the OMOP tables.
 
 
-| OMOP Table               | Date Field(s)                                        | Apply Shift? | Notes                                                  |
-|--------------------------|------------------------------------------------------|--------------|--------------------------------------------------------|
-| person                   | birth_datetime                                       | ✅           | Shift or remove MM-DD; or generalize to year_of_birth only |
-| death                    | death_date, death_datetime                           | ✅           | Shift if needed for analysis; else remove             |
-| visit_occurrence         | visit_start_date, visit_end_date                     | ✅           | Preserve intervals                                     |
+| OMOP Table               | Date Field(s)                                        | Apply Shift |                                                
+|--------------------------|------------------------------------------------------|--------------|
+| person                   | birth_datetime                                       | ✅           |
+| death                    | death_date, death_datetime                           | ✅           | 
+| visit_occurrence         | visit_start_date, visit_end_date                     | ✅           | 
 | condition_occurrence     | condition_start_date, condition_end_date             | ✅           |                                                        |
 | drug_exposure            | drug_exposure_start_date, drug_exposure_end_date     | ✅           |                                                        |
 | procedure_occurrence     | procedure_date                                       | ✅           |                                                        |
