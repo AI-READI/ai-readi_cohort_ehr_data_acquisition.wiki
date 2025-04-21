@@ -16,4 +16,12 @@ If your site is participating in the AI-READI participant EHR data contribution,
 
 Person_id value in the OMOP Person table should be in compliance with the HIPAA Privacy Rule’s Safe Harbor de-identification standard. Here are the instructions for applying Safe Harbor de-identification practices specifically to omop person.person_id:
 
-* Avoid using internal medical record numbers (MRNs), patient IDs, or any directly identifying numbers as person_id.
+* Avoid using internal medical record numbers (MRNs), patient IDs, participant IDs or any directly identifying numbers as person_id. Use a randomly generated, non-reversible surrogate key. You can use use a salted cryptographic hash (e.g., SHA-256 with salt).
+
+* 3. Ensure One-to-One Consistency
+If your analysis requires longitudinal tracking of the same person:
+
+Maintain a mapping table internally (behind a firewall).
+
+Never release the mapping or original person_id with shared datasets.
+
