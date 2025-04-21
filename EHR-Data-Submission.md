@@ -18,10 +18,7 @@ Person_id value in the OMOP Person table should be in compliance with the HIPAA 
 
 * Avoid using internal medical record numbers (MRNs), patient IDs, participant IDs or any directly identifying numbers as person_id. Use a randomly generated, non-reversible surrogate key. You can use use a salted cryptographic hash (e.g., SHA-256 with salt).
 
-* 3. Ensure One-to-One Consistency
-If your analysis requires longitudinal tracking of the same person:
+* Ensure One-to-One Consistency - Subsquent submission of data must use the same person id that was generated. Therefore, 
+maintain a mapping table internally (behind a firewall). Never release the mapping or original person_id with shared datasets. 
 
-Maintain a mapping table internally (behind a firewall).
-
-Never release the mapping or original person_id with shared datasets.
 
