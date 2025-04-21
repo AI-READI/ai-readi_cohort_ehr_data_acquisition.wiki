@@ -29,9 +29,9 @@ Maintain an internal log or data dictionary explaining howow the person_id was t
 
 * To preserve temporal relationships (e.g., duration between visits or prescriptions), date shifting is commonly used. 
 
-1. create a table of person_id and date shift value:  per person, generate a random number that is a within a range of -180 to 180. 
+1. Create a table of person_id and date shift value:  per person, generate a random number that is a within a range of -180 to 180. 
 
-2. Shift all dates per person by a consistent, randomly assigned offset number gerated above. This ensures that no real date is exposed. 
+2. Apply shift to all dates fields in OMOP domain table: shift all dates per person by a consistent, randomly assigned offset number gerated above. This ensures that no real date is exposed. 
 
 
 
