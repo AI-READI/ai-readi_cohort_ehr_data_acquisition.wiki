@@ -25,7 +25,7 @@ maintain a mapping table internally (behind a firewall). Never release the mappi
 Maintain an internal log or data dictionary explaining howow the person_id was transformed. Should there be an error this documentation should provide the audit trail. Document who has access to the mapping and where it is maintained along with the matching AI-READI participant IDS.
  
 
-### OMOP CDM person-related date fields across all OMOP domain tables
+### OMOP CDM person-related date fields across all OMOP domain tables, per the HIPAA Safe Harbor de-identification method
 
 * To preserve temporal relationships (e.g., duration between visits or prescriptions), date shifting is commonly used. 
 
