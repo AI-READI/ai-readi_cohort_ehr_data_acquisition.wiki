@@ -27,7 +27,7 @@ Maintain an internal log or data dictionary explaining howow the person_id was t
 
 ### Date shift per person
 
-* OMOP CDM person-related date fields across all OMOP domain tables, per the HIPAA Safe Harbor de-identification method
+* Perform date shift OMOP CDM person-related date fields across all OMOP domain tables, per the HIPAA Safe Harbor de-identification method
 
 * Shift Date fields per person by a consistent date shift value: To preserve temporal relationships (e.g., duration between visits or prescriptions), date shifting is commonly used. 
 
