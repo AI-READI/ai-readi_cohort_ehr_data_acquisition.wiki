@@ -12,3 +12,8 @@ If your site is participating in the AI-READI participant EHR data contribution,
 * format of the zip file should adhere to the following [format](https://github.com/AI-READI/ai-readi_cohort_ehr_data_acquisition/wiki/zip-export-output-format). 
 
 ## Research Ready EHR dataset - specific instructions prior to submitting OMOP-fied EHR datasets
+* OMOP person.person_id
+
+Person_id value in the OMOP Person table should be in compliance with the HIPAA Privacy Rule’s Safe Harbor de-identification standard. Here are the instructions for applying Safe Harbor de-identification practices specifically to omop person.person_id:
+
+* Avoid using internal medical record numbers (MRNs), patient IDs, or any directly identifying numbers as person_id.
