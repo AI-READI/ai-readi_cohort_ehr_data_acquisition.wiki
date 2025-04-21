@@ -11,7 +11,7 @@ If your site is participating in the AI-READI participant EHR data contribution,
 
 * format of the zip file should adhere to the following [format](https://github.com/AI-READI/ai-readi_cohort_ehr_data_acquisition/wiki/zip-export-output-format). 
 
-## Research Ready EHR dataset - specific instructions prior to submitting OMOP-fied EHR datasets
+## Research Ready EHR dataset - specific instructions prior to submitting OMOP-fied EHR datasets, applying safe Harbor rules
 ### OMOP person.person_id
 
 Person_id value in the OMOP Person table should be in compliance with the HIPAA Privacy Rule’s Safe Harbor de-identification standard. Here are the instructions for applying Safe Harbor de-identification practices specifically to omop person.person_id:
@@ -24,17 +24,9 @@ maintain a mapping table internally (behind a firewall). Never release the mappi
 * Audit and Document
 Maintain an internal log or data dictionary explaining howow the person_id was transformed. Should there be an error this documentation should provide the audit trail. Document who has access to the mapping and where it is maintained along with the matching AI-READI participant IDS.
  
-```
-Example code
-import hashlib
-import os
 
-def generate_pseudonym_id(original_id, salt):
-    return hashlib.sha256(f"{salt}{original_id}".encode()).hexdigest()
+### OMOP CDM person-related date fields across all OMOP domain tables
 
-salt = os.urandom(16).hex()
-pseudonym_id = generate_pseudonym_id("12345", salt)
-```
 
 
 
