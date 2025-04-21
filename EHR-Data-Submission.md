@@ -46,11 +46,12 @@ Maintain an internal log or data dictionary explaining howow the person_id was t
 | observation              | observation_date                                     | ✅           |                                                        
 | device_exposure          | device_exposure_start_date, device_exposure_end_date | ✅           |   
 | care_site           | | |
-| provider | | |                                          
+| provider | | |   
+| location | | |                                       
 
 3. Cap age of a person to 89 or greater to 90: If you have a person whoes age is 89 or greater, set the age value to 90 by setting the birth year value. Individuals over 89 years old must have their age capped.
 
-4. zip can be left at 5 digits. We will clip it to 3 digits prior to clipping to three digits.
+4. Five digit zip codes: zip can be left at 5 digits. After generating the location ids, it will be clipped to 3 digits prior to releasing the dataset. 
 
 
 
