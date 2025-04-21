@@ -39,12 +39,12 @@ Maintain an internal log or data dictionary explaining howow the person_id was t
 | person                   | birth_datetime                                       | ✅           |
 | death                    | death_date, death_datetime                           | ✅           | 
 | visit_occurrence         | visit_start_date, visit_end_date                     | ✅           | 
-| condition_occurrence     | condition_start_date, condition_end_date             | ✅           |                                                        |
-| drug_exposure            | drug_exposure_start_date, drug_exposure_end_date     | ✅           |                                                        |
-| procedure_occurrence     | procedure_date                                       | ✅           |                                                        |
-| measurement              | measurement_date                                     | ✅           |                                                        |
-| observation              | observation_date                                     | ✅           |                                                        |
-| device_exposure          | device_exposure_start_date, device_exposure_end_date | ✅           |                                                        |
+| condition_occurrence     | condition_start_date, condition_end_date             | ✅           |                                                        
+| drug_exposure            | drug_exposure_start_date, drug_exposure_end_date     | ✅           |                                                        
+| procedure_occurrence     | procedure_date                                       | ✅           |                                                        
+| measurement              | measurement_date                                     | ✅           |                                                        
+| observation              | observation_date                                     | ✅           |                                                        
+| device_exposure          | device_exposure_start_date, device_exposure_end_date | ✅           |                                                        
 
 3. Cap age of a person to 89 or greater to 90: If you have a person whoes age is 89 or greater, set the age value to 90 by setting the birth year value. Individuals over 89 years old must have their age capped.
 
