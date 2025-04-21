@@ -10,3 +10,5 @@ If your site is participating in the AI-READI participant EHR data contribution,
 ![image](https://github.com/user-attachments/assets/6a972a54-49b8-40f7-8001-6469c3a499f5)
 
 * format of the zip file should adhere to the following [format](https://github.com/AI-READI/ai-readi_cohort_ehr_data_acquisition/wiki/zip-export-output-format). 
+
+## Research Ready EHR dataset - specific instructions prior to submitting OMOP-fied EHR datasets
