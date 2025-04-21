@@ -47,7 +47,8 @@ Maintain an internal log or data dictionary explaining howow the person_id was t
 | device_exposure          | device_exposure_start_date, device_exposure_end_date | ✅           |   
 | care_site           | | |
 | provider | | |   
-| location | | |                                       
+| location | | |     
+                               
 
 3. Cap age of a person to 89 or greater to 90: If you have a person whoes age is 89 or greater, set the age value to 90 by setting the birth year value. Individuals over 89 years old must have their age capped.
 
