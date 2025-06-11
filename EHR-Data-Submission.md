@@ -9,7 +9,7 @@ If your site is participating in the AI-READI participant EHR data contribution,
 * Local EHR data for the ai-readi participants are extracted and submitted
 ![image](https://github.com/user-attachments/assets/6a972a54-49b8-40f7-8001-6469c3a499f5)
 
-* When submitting data to the sFTP folder, please follow the ZIP file naming and structure as outlined in the following [format guide:](https://github.com/AI-READI/ai-readi_cohort_ehr_data_acquisition/wiki/zip-export-output-format). 
+* When submitting data to the sFTP folder, please follow the ZIP file naming and structure as outlined in the [format guide provided here.](https://github.com/AI-READI/ai-readi_cohort_ehr_data_acquisition/wiki/zip-export-output-format). 
 
 ## Research Ready EHR dataset - specific instructions prior to submitting OMOP-fied EHR datasets, applying safe Harbor rules
 ### OMOP person.person_id
