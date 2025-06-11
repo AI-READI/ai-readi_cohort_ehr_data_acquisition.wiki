@@ -5,7 +5,7 @@ If your site is participating in the AI-READI participant EHR data contribution,
 
 ## Overall process
 * Ai-readi participant ID at the local site is collected
-* The AI-READI participant ID is match with local patient ID
+* The AI-READI participant ID is matched with local patient ID to prepare local patient query
 * Local EHR data for the ai-readi participants are extracted and submitted
 ![image](https://github.com/user-attachments/assets/6a972a54-49b8-40f7-8001-6469c3a499f5)
 
