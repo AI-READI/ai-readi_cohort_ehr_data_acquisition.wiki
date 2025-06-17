@@ -18,8 +18,7 @@ Welcome to the ai-readi_cohort_ehr_data_acquisition wiki!
 * 	CDM_NAME	- Choose one: OMOP | PCORnet | ACT | TriNetX
 * 	CDM_VERSION	- Numbered version of your chosen CDM
 *       SHIFT_DATE_YN   - y or N
-*       MAX_NUM_SHIFT_DAYS - The maximum number of days that you are shifting dates. 
-Write Unknown if you do not know.
+*       MAX_NUM_SHIFT_DAYS - The maximum number of days that you are shifting dates. Write Unknown if you do not know.
 * 	RUN_DATE	- Date the current extract was run.
 * 	UPDATE_DATE - Date for which the data in this extract is current (i.e., the maximum date present in your dataset)
 * 	NEXT_SUBMISSION_Date - Next planned data submission date
