@@ -8,7 +8,7 @@ Welcome to the ai-readi_cohort_ehr_data_acquisition wiki!
 1. zip extract
 1. sFTP extract to AI-READI EHR incoming folder.
 
-## Manifest.csv
+
 ### Manifest.csv – this table contains one row with the following information. 
 ### Below is the dataSet manifest table structure: 
 * 	SITE_ABBREV_NAME– Abbreviation of the site name 
@@ -17,8 +17,7 @@ Welcome to the ai-readi_cohort_ehr_data_acquisition wiki!
 * 	CONTACT_EMAIL	- Email address of N3C technical contact at your site  
 * 	CDM_NAME	- Choose one: OMOP | PCORnet | ACT | TriNetX
 * 	CDM_VERSION	- Numbered version of your chosen CDM
-*       SHIFT_DATE_YN   - Y or N
-*       MAX_NUM_SHIFT_DAYS - The maximum number of days that you are shifting dates. Write Unknown if you do not know and NA if you do not shift dates.
+*       SHIFT_DATE_YN   - y or N
 * 	RUN_DATE	- Date the current extract was run.
 * 	UPDATE_DATE - Date for which the data in this extract is current (i.e., the maximum date present in your dataset)
 * 	NEXT_SUBMISSION_Date - Next planned data submission date
