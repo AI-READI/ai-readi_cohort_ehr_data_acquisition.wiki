@@ -3,7 +3,7 @@ If your site is participating in the AI-READI participant EHR data contribution,
 
 * [Please read Instructions for AI-READI site EHR data upload](https://docs.google.com/document/d/1hflYI3GxM5d1Ms-U-i8_qDhoyKfhgSUwpC6xvv5lSMk/edit?tab=t.0)
 
-_****_Please note that the new data you submit will replace your earlier submission. Be sure to include all available data for each participant to ensure each participant’s EHR completeness. 
+_**Please note that the new data you submit will replace your earlier submission. Be sure to include all available data for each participant to ensure each participant’s EHR completeness**_. 
 
 
 ## Overall process
