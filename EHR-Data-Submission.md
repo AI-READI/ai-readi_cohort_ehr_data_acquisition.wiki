@@ -22,7 +22,7 @@ Please use the AI-READI participant ID as the OMOP.person.person_id. This will a
 
 
 * Audit and Document
-Maintain an internal log or data dictionary explaining howow the person_id was transformed. Should there be an error this documentation should provide the audit trail. Document who has access to the mapping and where it is maintained along with the matching AI-READI participant IDS.
+Maintain an internal log or data dictionary explaining how the person_id was linked and tracked. Should there be an error this documentation should provide the audit trail. Document who has access to the mapping and where it is maintained along with the matching AI-READI participant IDS.
  
 
 ### Date shift per person
