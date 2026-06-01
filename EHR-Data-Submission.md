@@ -17,12 +17,9 @@ _**Please note that any new data upload will replace your prior submission. To e
 ## Research Ready EHR dataset - specific instructions prior to submitting OMOP-fied EHR datasets, applying safe Harbor rules
 ### OMOP person.person_id
 
-Person_id value in the OMOP Person table should be in compliance with the HIPAA Privacy Rule’s Safe Harbor de-identification standard. Here are the instructions for applying Safe Harbor de-identification practices specifically to omop person.person_id:
+Person_id value in the OMOP Person table should be AI-READI participant ID provided from the HUB. 
+Please use the AI-READI participant ID as the OMOP.person.person_id. This will allow linkage between the survey and EHR datasets and facilitate participant-level concordance analyses across data sources.
 
-* Avoid using internal medical record numbers (MRNs), patient IDs, participant IDs or any directly identifying numbers as person_id. Use a randomly generated, non-reversible surrogate key. You can use use a salted cryptographic hash (e.g., SHA-256 with salt) or other techniques to hash OMOP person.person_id.
-
-* Ensure One-to-One Consistency - Subsquent submission of data must use the same person id that was generated. Therefore, 
-maintain a mapping table internally (behind a firewall). Never release the mapping or original person_id with shared datasets. Same person_id in related tables must br consistent across all OMOP tables (e.g., observation, visit_occurrence, condition, drug_exposure, etc.).
 
 * Audit and Document
 Maintain an internal log or data dictionary explaining howow the person_id was transformed. Should there be an error this documentation should provide the audit trail. Document who has access to the mapping and where it is maintained along with the matching AI-READI participant IDS.
