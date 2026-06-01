@@ -1,9 +1,9 @@
-Instructions for AI-READI site EHR data upload
+# Instructions for AI-READI site EHR data upload
 
-Timeline for EHR Data Submission
-By June 2025: Submit EHR data for up to 100 participants
-December 1, 2025: Submit EHR data for all participants enrolled to date
-July 15, 2026: Submit EHR data for all participants enrolled to date
+## Timeline for EHR Data Submission
+* By June 2025: Submit EHR data for up to 100 participants
+* December 1, 2025: Submit EHR data for all participants enrolled to date
+* July 15, 2026: Submit EHR data for all participants enrolled to date
 
 Resources:
 [GitHub - AI-READI EHR Data Submission](https://github.com/AI-READI/ai-readi_cohort_ehr_data_acquisition/wiki/EHR-Data-Submission)
