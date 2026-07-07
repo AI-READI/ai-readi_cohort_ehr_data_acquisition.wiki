@@ -9,3 +9,5 @@ Welcome to the ai-readi_cohort_ehr_data_acquisition wiki!
 [Minimum QC Before Declaring Data Fit for use in AI-READI Research](https://github.com/AI-READI/ai-readi_cohort_ehr_data_acquisition/wiki/Minimum-QC-Before-Declaring-Data-Fit%E2%80%90for%E2%80%90Use-in-AI%E2%80%90READI-Research)
 
 [Useful SQL Code for Data Quality Control](https://github.com/AI-READI/ai-readi_cohort_ehr_data_acquisition/blob/main/useful_qc_check_code_blocks.md)
+
+
